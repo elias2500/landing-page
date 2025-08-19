@@ -1,0 +1,1 @@
+A landing page created using pure HTML and CSS. This is a project done in compliance with TheOdinProject's curriculum, which can be found [here](https://www.theodinproject.com/paths). The project outline is [here](https://www.theodinproject.com/lessons/foundations-landing-page).
