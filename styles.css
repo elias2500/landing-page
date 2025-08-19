@@ -77,10 +77,27 @@ button{
     display: flex;
     flex-direction: column;
     align-items: center;
+    gap: 30px;
+    margin-bottom: 30px;
 }
 
 .information h3{
     font-weight: 900;
     font-size: 36px;
     color: #1f2937;
+}
+
+.card-container{
+    display: flex;
+    gap: 30px;
+    width: 1000px;
+}
+
+.information-card{
+    text-align: center;
+}
+
+.information-card img{
+    border: 5px solid #3882f6;
+    border-radius: 10px;
 }
