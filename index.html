@@ -6,17 +6,17 @@
     <link rel="stylesheet" href="styles.css">
     <title>Ilias Kaleridis</title>
 </head>
-<body>
-    <header>
+<body class="column-flex">
+    <header class="flex">
         <p>Header Logo</p>
-        <nav>
+        <nav class="flex">
             <a href="">About</a>
             <a href="">Projects</a>
             <a href="">Get in touch!</a>
         </nav>
     </header>
-    <div class="hero">
-        <div class="hero-left">
+    <div class="flex hero">
+        <div class="column-flex hero-left">
             <h1>This is my portfolio website</h1>
             <p>I am Ilias Kaleridis. An ispiring Junior Web Developer. This 
                 website is a showcase of my projects
@@ -27,9 +27,9 @@
             <img src="images/dummy_600x400.png" alt="This is a placeholder image">
         </div>
     </div>
-    <div class="information">
+    <div class="column-flex information">
         <h3>Projects</h3>
-        <div class="card-container">
+        <div class="flex card-container">
             <div class="information-card">
                 <img src="images/dummy_130x130.png" alt="A picture of my thesis project">
                 <p>This is some subtext under an illustration image</p>
@@ -48,13 +48,27 @@
             </div>
         </div>
     </div>
-    <div class="quote">
+    <div class="column-flex quote">
         <p>If you wish to make an apple pie from scratch, 
             you must first invent the universe
         </p>
         <p id="left">
             -Carl Sagan
         </p>
+    </div>
+    <div class="flex call-to-action">
+        <div class="flex form">
+            <div>
+                <h3>Get in touch!</h3>
+                <p>Feel free to contact me. You can reach me by email
+                    at this address <a href="mailto:iliaskaleridis@gmail.com">iliaskaleridis@gmail.com</a>
+                </p>
+            </div>
+            <button>Contact me!</button>
+        </div>     
+    </div>
+    <div class="footer">
+        <p>Created by <a href="https://github.com/elias2500"></a>Ilias Kaleridis</p>
     </div>
 </body>
 </html>
